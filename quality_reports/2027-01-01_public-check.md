@@ -16,7 +16,7 @@ Values are never shown here. Each finding gives a location and a kind only.
 | Force-pushes or deleted branches (repo activity log) | 0 | no hidden commits found |
 | Wiki | not checked | enabled in settings; this environment could not open it |
 
-Method: detect-secrets (27 detectors), 21 custom patterns, and a full read. detect-secrets caught two planted fake keys in a control test.
+Method: detect-secrets (27 detectors), 20 custom patterns, and a full read. detect-secrets caught two planted fake keys in a control test.
 
 ## M2. Findings
 
